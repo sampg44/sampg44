@@ -2,7 +2,7 @@
  
 # Samantha M. Pacheco Gómez
 I'm a undergraduate student at LCG UNAM in Juriquilla, Qro, Mex.
-Interested in small RNA's, conservation genetics and discovering new topics to be interested in!
+Interested in conservation genetics, non-coding RNA's, and discovering new topics to be interested in!
 She/her
 
 reach me by: 
