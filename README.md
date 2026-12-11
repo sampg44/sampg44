@@ -2,7 +2,7 @@
  
 # Samantha M. Pacheco Gómez
 I'm a undergraduate student at LCG UNAM in Juriquilla, Qro, Mex.
-Interested in conservation genomics, epigenetics, and discovering new topics to be interested in!
+Interested in conservation genomics, climate change, epigenetics, ecology-evolution, and discovering new topics to be interested in!
 She/her
 
 reach me by: 
