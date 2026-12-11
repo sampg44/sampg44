@@ -1,4 +1,4 @@
-## Hi there 👋 It's Sam 🐵
+## Hi there 👋 It's Sam 
  
 # Samantha M. Pacheco Gómez
 I'm a undergraduate student at LCG UNAM in Juriquilla, Qro, Mex.
